@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 260" role="img" aria-label="Medical illustration of the throat showing tonsils, pharynx, larynx and epiglottis">
+  <defs>
+    <style>
+      .outline{fill:none;stroke:#263445;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+      .airway{fill:#F7E7B2;stroke:#263445;stroke-width:1.5}
+      .tonsil{fill:#E8AE00;stroke:#C49200;stroke-width:1.4;opacity:.9}
+      .epi{fill:#FFF6DE;stroke:#263445;stroke-width:1.5}
+      .tongue{fill:#E8AE00;opacity:.35;stroke:#C49200;stroke-width:1.4}
+      .label{font:11px system-ui,sans-serif;fill:#5A6B80}
+    </style>
+  </defs>
+  <!-- head/neck profile -->
+  <path d="M96 12c-30 0-52 20-54 48-1 14 2 28 8 38 4 8 6 14 6 22v20c0 8 4 14 10 18 8 6 14 14 16 24 2 8 2 20 2 30v20h40v-20c0-10 0-22 2-30 2-10 8-18 16-24 6-4 10-10 10-18v-20c0-8 2-14 6-22 6-10 9-24 8-38C160 32 142 12 122 12h-26z" fill="#FFF6DE" stroke="#263445" stroke-width="2"/>
+  <!-- oral cavity -->
+  <path class="airway" d="M78 78c0-6 6-10 14-10h20c8 0 14 4 14 10v20c0 12-8 22-20 24h-8c-12-2-20-12-20-24V78z"/>
+  <!-- tongue -->
+  <path class="tongue" d="M84 118c4 8 12 12 22 12s18-4 22-12c2 4 0 10-6 12-6 2-12 2-16 0-6 0-12-8-8-12z"/>
+  <!-- uvula -->
+  <path fill="#E8AE00" stroke="#C49200" stroke-width="1" d="M104 88c0 6 2 12 4 12s4-6 4-12-2-6-4-6-4 0-4 6z"/>
+  <!-- tonsils L/R -->
+  <ellipse class="tonsil" cx="82" cy="96" rx="8" ry="11"/>
+  <ellipse class="tonsil" cx="126" cy="96" rx="8" ry="11"/>
+  <!-- pharynx / larynx tube -->
+  <path class="airway" d="M96 134h16c4 10 4 22 2 32h-20c-2-10-2-22 2-32z"/>
+  <!-- epiglottis -->
+  <path class="epi" d="M100 132c0-6 4-10 8-10s8 4 8 10c-2 4-6 6-8 6s-6-2-8-6z"/>
+  <!-- trachea rings -->
+  <path class="outline" d="M94 170h20M95 180h18M96 190h16" stroke="#5A6B80" stroke-width="2" opacity=".6"/>
+  <!-- inflammation hotspot -->
+  <circle fill="#E8AE00" opacity=".25" cx="82" cy="96" r="16"/>
+  <circle fill="#E8AE00" opacity=".25" cx="126" cy="96" r="16"/>
+  <text class="label" x="22" y="248">Tonsils · pharynx · larynx · epiglottis</text>
+</svg>

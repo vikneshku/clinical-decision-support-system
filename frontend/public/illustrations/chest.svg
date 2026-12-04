@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 260" role="img" aria-label="Medical illustration of the chest showing heart, lungs, ribs and major vessels">
+  <defs>
+    <style>
+      .outline{fill:none;stroke:#263445;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+      .lung{fill:#F7E7B2;stroke:#263445;stroke-width:1.5}
+      .heart{fill:#E8AE00;stroke:#C49200;stroke-width:1.5}
+      .rib{fill:none;stroke:#5A6B80;stroke-width:1.2;opacity:.55}
+      .vessel{fill:none;stroke:#E8AE00;stroke-width:2;opacity:.7}
+      .label{font:11px system-ui,sans-serif;fill:#5A6B80}
+    </style>
+  </defs>
+  <!-- torso silhouette -->
+  <path d="M110 14c-30 0-52 14-60 40-6 20-8 48-8 76 0 40 8 70 20 90h96c12-20 20-50 20-90 0-28-2-56-8-76-8-26-30-40-60-40z" fill="#FFF6DE" stroke="#263445" stroke-width="2"/>
+  <!-- ribs -->
+  <path class="rib" d="M52 90c18 8 40 12 58 12s40-4 58-12M48 110c20 8 42 12 62 12s42-4 62-12M48 130c20 8 42 12 62 12s42-4 62-12M52 150c18 6 38 10 58 10s40-4 58-10"/>
+  <!-- lungs -->
+  <path class="lung" d="M104 84c-2 0-6 2-10 4-14 8-22 26-24 48-1 14 2 28 10 34 6 4 14 4 20 0 4-2 6-8 6-14V90c0-4-1-6-2-6z"/>
+  <path class="lung" d="M116 84c2 0 6 2 10 4 14 8 22 26 24 48 1 14-2 28-10 34-6 4-14 4-20 0-4-2-6-8-6-14V90c0-4 1-6 2-6z"/>
+  <!-- bronchi -->
+  <path class="outline" d="M110 84v22m0 0l-8 14m8-14l8 14" stroke-width="1.8"/>
+  <!-- heart -->
+  <path class="heart" d="M110 118c-4-8-14-10-18-4-4 6 0 14 6 20 4 4 8 8 12 12 4-4 8-8 12-12 6-6 10-14 6-20-4-6-14-4-18 4z"/>
+  <!-- aorta / vessels -->
+  <path class="vessel" d="M110 114c0-10 8-16 14-16m-14 16c0-10-8-16-14-16M104 98c-6-2-10-8-10-14m22 14c6-2 10-8 10-14"/>
+  <!-- chest pain hotspot -->
+  <circle fill="#E8AE00" opacity=".22" cx="100" cy="128" r="20"/>
+  <text class="label" x="14" y="248">Heart · lungs · ribs · great vessels</text>
+</svg>

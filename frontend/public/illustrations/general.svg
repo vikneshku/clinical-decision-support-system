@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 260" role="img" aria-label="Medical illustration of a whole-body figure indicating systemic symptoms such as fever and fatigue">
+  <defs>
+    <style>
+      .outline{fill:none;stroke:#263445;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+      .body{fill:#F7E7B2;stroke:#263445;stroke-width:1.6}
+      .fever{fill:#E8AE00;opacity:.3}
+      .temp{fill:none;stroke:#E8AE00;stroke-width:2;stroke-linecap:round}
+      .label{font:11px system-ui,sans-serif;fill:#5A6B80}
+    </style>
+  </defs>
+  <!-- fever halo -->
+  <circle class="fever" cx="110" cy="130" r="88"/>
+  <circle class="fever" cx="110" cy="130" r="70" opacity=".18"/>
+  <!-- figure -->
+  <circle class="body" cx="110" cy="48" r="20"/>
+  <path class="body" d="M96 70h28l14 8c6 4 10 10 10 18v40c0 6-4 10-10 10h-4l-2 40c0 4-4 8-8 8h-20c-4 0-8-4-8-8l-2-40h-4c-6 0-10-4-10-10V96c0-8 4-14 10-18l14-8z"/>
+  <path class="body" d="M84 82l-20 12c-4 2-6 6-6 10v18c0 4 2 6 6 6s6-2 6-6v-14l12-8"/>
+  <path class="body" d="M136 82l20 12c4 2 6 6 6 10v18c0 4-2 6-6 6s-6-2-6-6v-14l-12-8"/>
+  <path class="body" d="M100 196l-4 40c0 4 2 8 6 8s6-4 6-8l2-24 2 24c0 4 2 8 6 8s6-4 6-8l-4-40"/>
+  <!-- thermometer -->
+  <g transform="translate(178,60)">
+    <rect x="0" y="0" width="12" height="70" rx="6" fill="#FFF6DE" stroke="#263445" stroke-width="1.6"/>
+    <circle cx="6" cy="78" r="12" fill="#E8AE00" stroke="#C49200" stroke-width="1.5"/>
+    <rect x="3" y="30" width="6" height="48" rx="3" fill="#E8AE00" opacity=".85"/>
+    <path class="temp" d="M14 14h6m-6 10h4m-4 10h6m-6 10h4"/>
+  </g>
+  <!-- fatigue swirl near head -->
+  <path class="temp" d="M74 30c-4-4-2-10 4-10m-6 16c-6-2-6-10 0-12" opacity=".7"/>
+  <!-- hotspot whole body -->
+  <circle fill="#E8AE00" opacity=".12" cx="110" cy="130" r="46"/>
+  <text class="label" x="30" y="248">Fever · chills · fatigue · whole-body</text>
+</svg>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 260" role="img" aria-label="Medical illustration of the abdomen showing stomach, intestines, liver and digestive organs">
+  <defs>
+    <style>
+      .outline{fill:none;stroke:#263445;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+      .organ{fill:#F7E7B2;stroke:#263445;stroke-width:1.5}
+      .liver{fill:#E8AE00;stroke:#C49200;stroke-width:1.5;opacity:.85}
+      .bowel{fill:none;stroke:#5A6B80;stroke-width:4;stroke-linecap:round;opacity:.7}
+      .label{font:11px system-ui,sans-serif;fill:#5A6B80}
+    </style>
+  </defs>
+  <!-- abdomen outline -->
+  <path d="M110 16c-34 0-56 12-62 42-6 28-8 66-8 96 0 36 10 58 24 70h92c14-12 24-34 24-70 0-30-2-68-8-96-6-30-28-42-62-42z" fill="#FFF6DE" stroke="#263445" stroke-width="2"/>
+  <!-- ribcage top edge -->
+  <path class="outline" d="M60 70c16-10 34-14 50-14s34 4 50 14" stroke="#5A6B80" opacity=".5"/>
+  <!-- liver (upper right of patient = left of image) -->
+  <path class="liver" d="M64 76c-6 2-10 8-10 16 0 12 12 22 30 24 8 1 14-2 16-8 2-8-4-18-14-24-6-4-14-8-22-8z"/>
+  <!-- stomach -->
+  <path class="organ" d="M120 88c10-2 22 2 26 12 4 12-2 26-12 32-6 4-12 4-16 0-4-6-4-14 0-22 2-6 0-16-4-18-2-1 3-3 6-4z"/>
+  <!-- small bowel coils -->
+  <path class="bowel" d="M84 140c12-8 24 6 36-2s20 4 30-4M82 158c14-6 22 8 36 0s22 2 34-4M88 176c12-6 22 6 32 0s20 4 30-2"/>
+  <!-- large bowel frame -->
+  <path class="outline" d="M70 118c-4 20-4 44 2 62 4 12 14 20 28 20h24c14 0 24-8 28-20 6-18 6-42 2-62" stroke="#5A6B80" stroke-width="3" opacity=".55"/>
+  <!-- navel -->
+  <circle class="outline" cx="110" cy="152" r="4"/>
+  <!-- pain hotspot -->
+  <circle fill="#E8AE00" opacity=".25" cx="92" cy="130" r="22"/>
+  <circle fill="#E8AE00" opacity=".15" cx="92" cy="130" r="32"/>
+  <text class="label" x="16" y="248">Stomach · liver · intestines</text>
+</svg>

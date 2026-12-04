@@ -1,0 +1,375 @@
+{
+  "version": 1,
+  "source": "medical_images_50 (downloaded via Antigravity; Wikimedia Commons / open-access)",
+  "base_path": "/static/images/",
+  "note": "Educational illustrations only. Never used to determine a clinical prediction.",
+  "images": {
+    "abdominal-pain.svg": {
+      "type": "svg",
+      "bytes": 12255,
+      "extension": ".svg"
+    },
+    "allergy.png": {
+      "type": "jpeg",
+      "bytes": 34216,
+      "extension": ".png"
+    },
+    "back-pain.svg": {
+      "type": "svg",
+      "bytes": 161326,
+      "extension": ".svg"
+    },
+    "bladder.svg": {
+      "type": "svg",
+      "bytes": 168354,
+      "extension": ".svg"
+    },
+    "blood-cells.svg": {
+      "type": "svg",
+      "bytes": 51305,
+      "extension": ".svg"
+    },
+    "blood-vessels.svg": {
+      "type": "svg",
+      "bytes": 462953,
+      "extension": ".svg"
+    },
+    "brain.svg": {
+      "type": "svg",
+      "bytes": 148215,
+      "extension": ".svg"
+    },
+    "breathing-difficulty.svg": {
+      "type": "svg",
+      "bytes": 5069,
+      "extension": ".svg"
+    },
+    "burn.svg": {
+      "type": "svg",
+      "bytes": 141591,
+      "extension": ".svg"
+    },
+    "chest-pain.svg": {
+      "type": "svg",
+      "bytes": 904799,
+      "extension": ".svg"
+    },
+    "cough.svg": {
+      "type": "svg",
+      "bytes": 904799,
+      "extension": ".svg"
+    },
+    "dehydration.svg": {
+      "type": "svg",
+      "bytes": 5014,
+      "extension": ".svg"
+    },
+    "diarrhea.svg": {
+      "type": "svg",
+      "bytes": 904799,
+      "extension": ".svg"
+    },
+    "dizziness.svg": {
+      "type": "svg",
+      "bytes": 343836,
+      "extension": ".svg"
+    },
+    "ear-pain.svg": {
+      "type": "svg",
+      "bytes": 904799,
+      "extension": ".svg"
+    },
+    "ear.svg": {
+      "type": "svg",
+      "bytes": 51067,
+      "extension": ".svg"
+    },
+    "eye-pain.svg": {
+      "type": "svg",
+      "bytes": 1714723,
+      "extension": ".svg"
+    },
+    "eye.svg": {
+      "type": "svg",
+      "bytes": 343618,
+      "extension": ".svg"
+    },
+    "fever.svg": {
+      "type": "svg",
+      "bytes": 1221621,
+      "extension": ".svg"
+    },
+    "fracture.svg": {
+      "type": "svg",
+      "bytes": 3506,
+      "extension": ".svg"
+    },
+    "gallbladder.svg": {
+      "type": "svg",
+      "bytes": 81920,
+      "extension": ".svg"
+    },
+    "headache.svg": {
+      "type": "svg",
+      "bytes": 37177,
+      "extension": ".svg"
+    },
+    "heart.svg": {
+      "type": "svg",
+      "bytes": 99098,
+      "extension": ".svg"
+    },
+    "intestines.svg": {
+      "type": "svg",
+      "bytes": 415148,
+      "extension": ".svg"
+    },
+    "joint-pain.svg": {
+      "type": "svg",
+      "bytes": 51642,
+      "extension": ".svg"
+    },
+    "kidneys.svg": {
+      "type": "svg",
+      "bytes": 297880,
+      "extension": ".svg"
+    },
+    "knee-pain.svg": {
+      "type": "svg",
+      "bytes": 32658,
+      "extension": ".svg"
+    },
+    "liver.svg": {
+      "type": "svg",
+      "bytes": 204849,
+      "extension": ".svg"
+    },
+    "lungs.svg": {
+      "type": "svg",
+      "bytes": 73665,
+      "extension": ".svg"
+    },
+    "muscle-pain.svg": {
+      "type": "svg",
+      "bytes": 904799,
+      "extension": ".svg"
+    },
+    "nausea.svg": {
+      "type": "svg",
+      "bytes": 1714723,
+      "extension": ".svg"
+    },
+    "neck-pain.svg": {
+      "type": "svg",
+      "bytes": 1126257,
+      "extension": ".svg"
+    },
+    "nose.svg": {
+      "type": "svg",
+      "bytes": 5982029,
+      "extension": ".svg"
+    },
+    "pancreas.svg": {
+      "type": "svg",
+      "bytes": 25140,
+      "extension": ".svg"
+    },
+    "rash.svg": {
+      "type": "svg",
+      "bytes": 893003,
+      "extension": ".svg"
+    },
+    "shoulder-pain.svg": {
+      "type": "svg",
+      "bytes": 3565727,
+      "extension": ".svg"
+    },
+    "skeleton.svg": {
+      "type": "svg",
+      "bytes": 862210,
+      "extension": ".svg"
+    },
+    "skin.svg": {
+      "type": "svg",
+      "bytes": 1902365,
+      "extension": ".svg"
+    },
+    "spine.svg": {
+      "type": "svg",
+      "bytes": 50276,
+      "extension": ".svg"
+    },
+    "stomach.svg": {
+      "type": "svg",
+      "bytes": 415148,
+      "extension": ".svg"
+    },
+    "stroke-warning.svg": {
+      "type": "svg",
+      "bytes": 343836,
+      "extension": ".svg"
+    },
+    "teeth.svg": {
+      "type": "svg",
+      "bytes": 150802,
+      "extension": ".svg"
+    },
+    "throat.svg": {
+      "type": "svg",
+      "bytes": 394206,
+      "extension": ".svg"
+    },
+    "vomiting.svg": {
+      "type": "svg",
+      "bytes": 904799,
+      "extension": ".svg"
+    },
+    "wound.png": {
+      "type": "jpeg",
+      "bytes": 67429,
+      "extension": ".png"
+    }
+  },
+  "mappings": {
+    "heart": "heart.svg",
+    "lungs": "lungs.svg",
+    "brain": "brain.svg",
+    "liver": "liver.svg",
+    "kidneys": "kidneys.svg",
+    "stomach": "stomach.svg",
+    "spine": "spine.svg",
+    "bladder": "bladder.svg",
+    "pancreas": "pancreas.svg",
+    "gallbladder": "gallbladder.svg",
+    "intestines": "intestines.svg",
+    "ear": "ear.svg",
+    "eye": "eye.svg",
+    "nose": "nose.svg",
+    "throat": "throat.svg",
+    "teeth": "teeth.svg",
+    "skin": "skin.svg",
+    "skeleton": "skeleton.svg",
+    "blood_cells": "blood-cells.svg",
+    "blood_vessels": "blood-vessels.svg",
+    "chest_pain": "chest-pain.svg",
+    "headache": "headache.svg",
+    "fever": "fever.svg",
+    "cough": "cough.svg",
+    "breathing_difficulty": "breathing-difficulty.svg",
+    "knee_pain": "knee-pain.svg",
+    "shoulder_pain": "shoulder-pain.svg",
+    "neck_pain": "neck-pain.svg",
+    "rash": "rash.svg",
+    "wound": "wound.png",
+    "fracture": "fracture.svg",
+    "dizziness": "dizziness.svg",
+    "joint_pain": "joint-pain.svg",
+    "muscle_pain": "muscle-pain.svg",
+    "stroke_warning": "stroke-warning.svg",
+    "dehydration": "dehydration.svg",
+    "allergy": "allergy.png",
+    "back_pain": "back-pain.svg",
+    "abdominal_pain": "abdominal-pain.svg",
+    "stomach_pain": "abdominal-pain.svg",
+    "toothache": "teeth.svg",
+    "urinary_symptoms": "bladder.svg",
+    "urinary_pain": "bladder.svg",
+    "frequent_urination": "bladder.svg",
+    "ear_pain": "ear-pain.svg",
+    "eye_pain": "eye-pain.svg",
+    "nausea": "nausea.svg",
+    "vomiting": "vomiting.svg",
+    "diarrhea": "diarrhea.svg",
+    "burn": "burn.svg",
+    "sore_throat": "throat.svg",
+    "runny_nose": "nose.svg",
+    "sneezing": "nose.svg",
+    "itching": "skin.svg",
+    "confusion": "brain.svg",
+    "palpitations": "heart.svg",
+    "wheezing": "lungs.svg",
+    "chills": "fever.svg",
+    "sweats": "fever.svg",
+    "night_sweats": "fever.svg",
+    "fatigue": "blood-cells.svg",
+    "loss_of_appetite": "stomach.svg",
+    "neck_stiffness": "neck-pain.svg",
+    "sore_eye": "eye.svg"
+  },
+  "search_aliases": {
+    "stomach pain": "abdominal_pain",
+    "tummy pain": "abdominal_pain",
+    "belly pain": "abdominal_pain",
+    "back pain": "back_pain",
+    "lower back": "back_pain",
+    "chest pain": "chest_pain",
+    "heart": "heart",
+    "liver": "liver",
+    "cough": "cough",
+    "fever": "fever",
+    "headache": "headache",
+    "head pain": "headache",
+    "breathing": "breathing_difficulty",
+    "shortness of breath": "breathing_difficulty",
+    "skin rash": "rash",
+    "joint pain": "joint_pain",
+    "muscle pain": "muscle_pain",
+    "tooth pain": "toothache",
+    "dizziness": "dizziness",
+    "vertigo": "dizziness",
+    "urinary": "urinary_symptoms",
+    "uti": "urinary_symptoms",
+    "kidney pain": "kidneys",
+    "knee": "knee_pain",
+    "shoulder": "shoulder_pain",
+    "neck": "neck_pain",
+    "wound": "wound",
+    "injury": "wound",
+    "fracture": "fracture",
+    "broken bone": "fracture",
+    "allergy": "allergy",
+    "allergic": "allergy",
+    "dehydration": "dehydration",
+    "stroke": "stroke_warning",
+    "brain": "brain",
+    "lungs": "lungs",
+    "stomach": "stomach",
+    "nausea": "nausea",
+    "vomiting": "vomiting",
+    "diarrhea": "diarrhea",
+    "burn": "burn"
+  },
+  "missing": {
+    "rabies_exposure": "No matching image in downloaded collection (README: NOT FOUND)",
+    "constipation": "No matching image in downloaded collection (README: NOT FOUND)",
+    "heart_attack_warning": "No matching image; heart.svg is anatomy only, not warning signs"
+  },
+  "duplicates": [
+    [
+      "chest-pain.svg",
+      "cough.svg",
+      "diarrhea.svg",
+      "ear-pain.svg",
+      "muscle-pain.svg",
+      "vomiting.svg"
+    ],
+    [
+      "dizziness.svg",
+      "stroke-warning.svg"
+    ],
+    [
+      "eye-pain.svg",
+      "nausea.svg"
+    ],
+    [
+      "intestines.svg",
+      "stomach.svg"
+    ]
+  ],
+  "substitutions": {
+    "toothache": "teeth.svg (teeth anatomy; no toothache-specific image in collection)",
+    "urinary_symptoms": "bladder.svg (urinary bladder anatomy; no UTI-specific image in collection)",
+    "urinary_pain": "bladder.svg",
+    "frequent_urination": "bladder.svg"
+  }
+}

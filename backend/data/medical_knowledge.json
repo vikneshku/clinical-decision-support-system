@@ -1,0 +1,72 @@
+[
+  {
+    "title": "Community-Acquired Pneumonia Guidelines",
+    "source": "Infectious Diseases Society of America",
+    "keywords": ["pneumonia", "fever", "cough", "breathing difficulty", "chest pain", "respiratory", "infection", "lung"],
+    "summary": "Community-acquired pneumonia (CAP) is characterized by fever, productive cough, dyspnea, and chest pain. Diagnosis typically requires chest X-ray showing new infiltrate. Empiric antibiotic therapy recommended based on severity assessment. Outpatient treatment appropriate for low-severity cases. Hospitalization recommended for high-severity cases with respiratory compromise.",
+    "url": "#"
+  },
+  {
+    "title": "Influenza Clinical Management",
+    "source": "WHO Influenza Guidelines",
+    "keywords": ["influenza", "flu", "fever", "cough", "muscle pain", "fatigue", "headache", "respiratory", "viral"],
+    "summary": "Influenza presents with abrupt onset of fever, myalgia, headache, and respiratory symptoms. Antiviral treatment with oseltamivir most effective within 48 hours of symptom onset. Supportive care includes rest, hydration, and antipyretics. Annual vaccination is the primary prevention strategy.",
+    "url": "#"
+  },
+  {
+    "title": "Acute Bronchitis Management",
+    "source": "American Academy of Family Physicians",
+    "keywords": ["bronchitis", "cough", "chest discomfort", "respiratory", "inflammation", "bronchial"],
+    "summary": "Acute bronchitis typically follows a viral upper respiratory infection. Main symptom is persistent cough lasting 1-3 weeks. Chest discomfort common. Antibiotics generally not recommended unless bacterial infection suspected. Supportive care with cough suppressants and bronchodilators if wheezing present.",
+    "url": "#"
+  },
+  {
+    "title": "Acute Gastroenteritis in Adults",
+    "source": "CDC Gastroenteritis Guidelines",
+    "keywords": ["gastroenteritis", "nausea", "vomiting", "diarrhea", "abdominal pain", "stomach", "intestinal", "dehydration"],
+    "summary": "Acute gastroenteritis presents with nausea, vomiting, diarrhea, and abdominal cramps. Most cases are viral in origin (norovirus, rotavirus). Treatment focuses on oral rehydration and electrolyte replacement. Antibiotics only indicated for bacterial causes with severe presentation. Most cases self-resolve within 3-5 days.",
+    "url": "#"
+  },
+  {
+    "title": "Migraine Headache Diagnosis and Treatment",
+    "source": "American Headache Society",
+    "keywords": ["migraine", "headache", "dizziness", "nausea", "light sensitivity", "neurology", "pain"],
+    "summary": "Migraine is a common neurological condition causing severe headache, often unilateral, with associated nausea, photophobia, and phonophobia. Acute treatment includes triptans and NSAIDs. Preventive therapy recommended for frequent attacks. Trigger identification and lifestyle modifications important for management.",
+    "url": "#"
+  },
+  {
+    "title": "Meningitis Emergency Management",
+    "source": "Emergency Medicine Guidelines",
+    "keywords": ["meningitis", "neck stiffness", "confusion", "fever", "headache", "emergency", "neurological", "infection"],
+    "summary": "Bacterial meningitis is a medical emergency presenting with fever, neck stiffness, altered mental status, and headache. Empiric antibiotics must be administered immediately after blood cultures. Delayed treatment significantly increases mortality and morbidity. Lumbar puncture confirms diagnosis.",
+    "url": "#"
+  },
+  {
+    "title": "Asthma Exacerbation Management",
+    "source": "Global Initiative for Asthma (GINA)",
+    "keywords": ["asthma", "wheezing", "breathing difficulty", "chest tightness", "respiratory", "bronchospasm"],
+    "summary": "Asthma exacerbation presents with wheezing, dyspnea, chest tightness, and cough. Severity assessment guides treatment intensity. Short-acting beta-agonists are first-line for acute relief. Systemic corticosteroids for moderate-severe exacerbations. Severe cases require emergency department evaluation.",
+    "url": "#"
+  },
+  {
+    "title": "Upper Respiratory Infection (Common Cold)",
+    "source": "Primary Care Guidelines",
+    "keywords": ["common cold", "runny nose", "sneezing", "sore throat", "nasal congestion", "viral", "upper respiratory"],
+    "summary": "The common cold is a viral upper respiratory infection causing rhinorrhea, sneezing, sore throat, and nasal congestion. Self-limiting condition resolving in 7-10 days. Treatment is supportive: rest, fluids, and symptom relief. Antibiotics not indicated. Decongestants and analgesics may provide symptomatic relief.",
+    "url": "#"
+  },
+  {
+    "title": "COVID-19 Clinical Presentation",
+    "source": "WHO COVID-19 Guidelines",
+    "keywords": ["covid", "coronavirus", "fever", "cough", "breathing difficulty", "loss of taste", "loss of smell", "respiratory"],
+    "summary": "COVID-19 presents with fever, cough, fatigue, and possible loss of taste or smell. Severity ranges from mild to critical. Breathing difficulty indicates possible pneumonia requiring medical evaluation. High-risk patients include elderly and those with comorbidities. Isolation and monitoring recommended.",
+    "url": "#"
+  },
+  {
+    "title": "Food Poisoning Clinical Assessment",
+    "source": "CDC Foodborne Illness Guidelines",
+    "keywords": ["food poisoning", "nausea", "vomiting", "diarrhea", "abdominal cramps", "foodborne", "bacterial", "toxin"],
+    "summary": "Food poisoning typically presents within hours to days after contaminated food ingestion. Symptoms include nausea, vomiting, diarrhea, and abdominal cramps. Most cases are self-limiting. Bacterial causes may require antibiotic therapy. Severe dehydration or bloody diarrhea warrants emergency evaluation.",
+    "url": "#"
+  }
+]

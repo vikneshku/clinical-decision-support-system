@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 260" role="img" aria-label="Medical illustration of the urinary system showing kidneys, ureters and bladder">
+  <defs>
+    <style>
+      .outline{fill:none;stroke:#263445;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+      .kidney{fill:#F7E7B2;stroke:#263445;stroke-width:1.5}
+      .ureter{fill:none;stroke:#5A6B80;stroke-width:3;stroke-linecap:round;opacity:.7}
+      .bladder{fill:#E8AE00;stroke:#C49200;stroke-width:1.5;opacity:.85}
+      .label{font:11px system-ui,sans-serif;fill:#5A6B80}
+    </style>
+  </defs>
+  <!-- body outline -->
+  <path d="M110 14c-28 0-48 12-56 34-6 20-8 48-8 76 0 36 8 68 18 90h92c10-22 18-54 18-90 0-28-2-56-8-76-8-22-28-34-56-34z" fill="#FFF6DE" stroke="#263445" stroke-width="2"/>
+  <!-- kidneys -->
+  <path class="kidney" d="M74 78c-10 0-16 8-16 18s6 22 16 26c8 3 14-2 14-12V92c0-10-6-14-14-14z"/>
+  <path class="kidney" d="M146 78c10 0 16 8 16 18s-6 22-16 26c-8 3-14-2-14-12V92c0-10 6-14 14-14z"/>
+  <!-- renal pelvis -->
+  <path class="outline" d="M86 100h8m-8 0l-6 6m6-6l-6-6m48 6h-8m8 0l6 6m-6-6l6-6" stroke="#E8AE00" stroke-width="1.6"/>
+  <!-- ureters -->
+  <path class="ureter" d="M86 118c2 14 4 28 6 40m42-40c-2 14-4 28-6 40"/>
+  <!-- bladder -->
+  <ellipse class="bladder" cx="110" cy="176" rx="26" ry="20"/>
+  <!-- urethra -->
+  <path class="outline" d="M110 196v16" stroke="#E8AE00" stroke-width="3"/>
+  <!-- pain hotspot -->
+  <circle fill="#E8AE00" opacity=".25" cx="110" cy="176" r="26"/>
+  <circle fill="#E8AE00" opacity=".14" cx="110" cy="176" r="36"/>
+  <!-- labels -->
+  <text class="label" x="46" y="70">Kidney</text>
+  <text class="label" x="140" y="70">Kidney</text>
+  <text class="label" x="128" y="180">Bladder</text>
+  <text class="label" x="18" y="248">Kidneys · ureters · bladder</text>
+</svg>
